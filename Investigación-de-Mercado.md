@@ -1,0 +1,1 @@
+Aquí investigamos los juegos similares al producto final que tenemos visualizado y evaluamos las diferencias y similitudes, a la vez que comparamos estadísticas de estos juegos.
