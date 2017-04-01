@@ -1,0 +1,1 @@
+Aquí realizamos la Investigación de Mercado en el ámbito de los videojuegos, y en específico investigamos los juegos que comparten el género o ciertas características con el producto final que hemos visualizado, al igual que ciertas estadísticas.
