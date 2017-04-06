@@ -1,0 +1,1 @@
+// Acá va a ir la "historia" del juego, la cual no tengo idea de cómo va a ser. 💯 
