@@ -20,7 +20,7 @@
 <td>$25.99</td>
 <td>Sí</td>
 <td>Un jugador/Cooperativo local</td>
-<td>PEGI 16</td>
+<td>M (+17)</td>
 <td>2D</td>
 <td>97%</td>
 <td>ETD</td>
