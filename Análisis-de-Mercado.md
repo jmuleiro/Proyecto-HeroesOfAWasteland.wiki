@@ -99,6 +99,7 @@ height:auto;
 <td>Dinamicidad</td>
 </tr>
 </table>
+<img src="http://www.broforcegame.com/images/screenshots/screenshot3.png"/>
 <table>
 <tr> 
 <th>Nombre</th>
