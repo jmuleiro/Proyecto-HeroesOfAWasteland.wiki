@@ -1,17 +1,5 @@
 <html>
 <head>
-<style type="text/css">
-.imgizq{
-float:left;
-}
-.imgder{
-float:right;
-}
-img{
-width:100px;
-height:auto;
-}
-</style>
 </head>
 <body>
 <table>
