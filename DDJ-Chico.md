@@ -12,7 +12,8 @@ Nuestra competencia está en aquellos juegos que se asemejan más al nuestro, y 
 - Broforce
 - Super Meat Boy
 - Terraria
-	Nuestro juego tendrá ciertas características en las que nos basaremos para adquirir el interés de compradores. Los Puntos Claves de Venta están listados a continuación:
+	
+Nuestro juego tendrá ciertas características en las que nos basaremos para adquirir el interés de compradores. Los Puntos Claves de Venta están listados a continuación:
 - Una diversidad infinita de mapas
 - Variedad de personajes
 - Banda sonora épica
